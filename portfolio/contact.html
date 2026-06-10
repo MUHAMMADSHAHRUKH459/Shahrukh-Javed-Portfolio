@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Shahrukh Javed</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<body>
+
+  <!-- Page Transition Overlay -->
+  <div class="page-overlay"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Side Social Bar -->
+  <aside class="side-social">
+    <a href="https://www.linkedin.com/in/shahrukh-javed459/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/MUHAMMADSHAHRUKH459?"   target="_blank">GitHub</a>
+    <a href="https://www.instagram.com/shahruk_javed_/"  target="_blank">Instagram</a>
+  </aside>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="index.html" class="nav-logo" data-transition>SJ<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html"   data-transition>home</a></li>
+      <li><a href="works.html"   data-transition>works</a></li>
+      <li><a href="about.html"   data-transition>about</a></li>
+      <li><a href="contact.html" data-transition>contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== CONTACT HERO ===================== -->
+  <section class="contact-hero">
+    <div class="container">
+      <p class="section-label reveal">Get In Touch</p>
+      <h1 class="contact-title">
+        <span class="reveal">Let's</span>
+        <span class="reveal delay-1">Work<span class="accent">.</span></span>
+      </h1>
+      <p class="contact-subtitle reveal delay-2">
+        Have a project in mind? Let's build something great together.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT BODY ===================== -->
+  <section class="contact-body">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- LEFT: Info -->
+        <div class="contact-info reveal-left">
+
+          <div class="info-block">
+            <p class="info-label">Email</p>
+            <a href="mailto:shahrukhjaved459@gmail.com" class="info-value">
+              shahrukhjaved459@gmail.com
+            </a>
+          </div>
+
+          <div class="info-block">
+            <p class="info-label">Phone</p>
+            <a href="tel:+923205421692" class="info-value">
+              +92 320 542 1692
+            </a>
+          </div>
+
+          <div class="info-block">
+            <p class="info-label">Location</p>
+            <p class="info-value">Karachi, Pakistan</p>
+          </div>
+
+          <div class="info-block">
+            <p class="info-label">Availability</p>
+            <p class="info-value">
+              <span class="avail-dot"></span>
+              Open to Remote Work
+            </p>
+          </div>
+
+          <div class="info-socials">
+            <p class="info-label">Socials</p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/shahrukh-javed459/" target="_blank" class="social-link">
+                LinkedIn <span class="arrow">↗</span>
+              </a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459?" target="_blank" class="social-link">
+                GitHub <span class="arrow">↗</span>
+              </a>
+              <a href="https://www.instagram.com/shahruk_javed_/" target="_blank" class="social-link">
+                Instagram <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT: Form -->
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="off" required />
+                <span class="form-error" id="nameErr">Please enter your name.</span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="off" required />
+                <span class="form-error" id="emailErr">Please enter a valid email.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Collaboration" autocomplete="off" required />
+              <span class="form-error" id="subjectErr">Please enter a subject.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="budget">Budget Range <span class="optional">(optional)</span></label>
+              <select id="budget" name="budget">
+                <option value="" disabled selected>Select a range</option>
+                <option value="lt500">Under $500</option>
+                <option value="500-1000">$500 – $1,000</option>
+                <option value="1000-3000">$1,000 – $3,000</option>
+                <option value="3000+">$3,000+</option>
+                <option value="discuss">Let's discuss</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell me about your project, goals, and timeline..." required></textarea>
+              <span class="form-error" id="messageErr">Please write a message.</span>
+            </div>
+
+            <button type="submit" class="btn submit-btn">
+              <span id="btnText">Send Message ↗</span>
+              <span id="btnLoader" class="btn-loader" style="display:none;">Sending...</span>
+            </button>
+
+            <!-- Success message -->
+            <div class="form-success" id="formSuccess">
+              <span class="accent">✦</span>
+              Message sent! I'll get back to you within 24 hours.
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BIG EMAIL CTA ===================== -->
+  <section class="email-cta">
+    <div class="marquee-wrapper">
+      <div class="marquee-track marquee-slow">
+        <span>shahrukhjaved459@gmail.com</span>
+        <span class="dot accent">✦</span>
+        <span>Let's Build Together</span>
+        <span class="dot accent">✦</span>
+        <span>shahrukhjaved459@gmail.com</span>
+        <span class="dot accent">✦</span>
+        <span>Let's Build Together</span>
+        <span class="dot accent">✦</span>
+        <span>shahrukhjaved459@gmail.com</span>
+        <span class="dot accent">✦</span>
+        <span>Let's Build Together</span>
+        <span class="dot accent">✦</span>
+        <span>shahrukhjaved459@gmail.com</span>
+        <span class="dot accent">✦</span>
+        <span>Let's Build Together</span>
+        <span class="dot accent">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Sitemap</h4>
+        <ul>
+          <li><a href="index.html"   data-transition>Home</a></li>
+          <li><a href="works.html"   data-transition>Works</a></li>
+          <li><a href="about.html"   data-transition>About</a></li>
+          <li><a href="contact.html" data-transition>Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Social</h4>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/shahrukh-javed459/" target="_blank">LinkedIn</a></li>
+          <li><a href="https://github.com/MUHAMMADSHAHRUKH459?"   target="_blank">GitHub</a></li>
+          <li><a href="https://www.instagram.com/shahruk_javed_/"  target="_blank">Instagram</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:shahrukhjaved459@gmail.com">shahrukhjaved459@gmail.com</a></li>
+          <li><a href="tel:+923205421692">+92 320 542 1692</a></li>
+          <li><a>Karachi, Pakistan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Shahrukh Javed — Crafted in Karachi with ♥</p>
+      <a href="#" class="back-top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

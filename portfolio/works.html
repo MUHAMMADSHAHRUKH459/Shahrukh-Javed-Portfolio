@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Works — Shahrukh Javed</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/works.css" />
+</head>
+<body>
+
+  <!-- Page Transition Overlay -->
+  <div class="page-overlay"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Side Social Bar -->
+  <aside class="side-social">
+    <a href="https://www.linkedin.com/in/shahrukh-javed459/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/MUHAMMADSHAHRUKH459?"   target="_blank">GitHub</a>
+    <a href="https://www.instagram.com/shahruk_javed_/"  target="_blank">Instagram</a>
+  </aside>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="index.html" class="nav-logo" data-transition>SJ<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html"   data-transition>home</a></li>
+      <li><a href="works.html"   data-transition>works</a></li>
+      <li><a href="about.html"   data-transition>about</a></li>
+      <li><a href="contact.html" data-transition>contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===================== PAGE HEADER ===================== -->
+  <section class="page-header">
+    <div class="container">
+      <p class="section-label reveal">Selected Projects</p>
+      <h1 class="page-title">
+        <span class="title-line reveal">My</span>
+        <span class="title-line reveal delay-1">Works<span class="accent">.</span></span>
+      </h1>
+      <p class="page-subtitle reveal delay-2">
+        Real-world applications built end-to-end —<br />
+        from architecture to deployment.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== FILTER TABS ===================== -->
+  <div class="filter-bar reveal">
+    <div class="container">
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+        <button class="filter-btn" data-filter="ai">AI / Chatbot</button>
+        <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== PROJECTS GRID ===================== -->
+  <section class="projects-section">
+    <div class="container">
+      <div class="projects-grid">
+
+        <!-- ================================================
+             PROJECT 1 — SmartMobileHub
+             👉 src="images/project1.jpg"  →  apni image ka naam
+             👉 href="YOUR_LINK_HERE"      →  apna live link
+        ================================================ -->
+        <article class="project-card reveal" data-category="fullstack ecommerce">
+          <div class="card-image">
+            <img
+              src="images/project1.jpg"
+              alt="SmartMobileHub"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <!-- Fallback placeholder (auto-hides when image loads) -->
+            <div class="card-image-placeholder" style="display:none;">
+              <span>SMH</span>
+            </div>
+            <div class="card-overlay">
+              <a href="https://smart-mobile-hub-chwh.vercel.app/" target="_blank" class="card-link">View Live ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/SmartMobileHub" target="_blank" class="card-link card-link-gh">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag">Full-Stack</span>
+              <span class="tag">E-Commerce</span>
+              <span class="card-year">2024</span>
+            </div>
+            <h2 class="card-title">SmartMobileHub</h2>
+            <p class="card-desc">
+              A complete e-commerce platform for mobile devices with a custom admin dashboard. Handled full development lifecycle — architecture, backend APIs, frontend UI, and cloud deployment.
+            </p>
+            <div class="card-stack">
+              <span>React</span>
+              <span>Next.js</span>
+              <span>Node.js</span>
+              <span>PostgreSQL</span>
+              <span>Tailwind</span>
+            </div>
+            <div class="card-links">
+              <a href="https://smart-mobile-hub-chwh.vercel.app/" target="_blank" class="card-ext-link">Live Site ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/SmartMobileHub" target="_blank" class="card-ext-link">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================================================
+             PROJECT 2 — MSR.AI
+             👉 src="images/project2.jpg"  →  apni image ka naam
+             👉 href="YOUR_LINK_HERE"      →  apna live link
+        ================================================ -->
+        <article class="project-card reveal delay-1" data-category="ai fullstack">
+          <div class="card-image">
+            <img
+              src="images/project2.jpg"
+              alt="MSR.AI"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="card-image-placeholder msr" style="display:none;">
+              <span>MSR.AI</span>
+            </div>
+            <div class="card-overlay">
+              <a href="#" target="_blank" class="card-link">View Live ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/AI-Employee" target="_blank" class="card-link card-link-gh">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag">AI</span>
+              <span class="tag">SaaS</span>
+              <span class="card-year">2024</span>
+            </div>
+            <h2 class="card-title">MSR<span class="accent">.AI</span></h2>
+            <p class="card-desc">
+              An AI-powered SaaS platform featuring intelligent automation pipelines, smart dashboards, and advanced user workflows designed for modern businesses.
+            </p>
+            <div class="card-stack">
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>OpenAI</span>
+              <span>PostgreSQL</span>
+            </div>
+            <div class="card-links">
+              <a href="#" target="_blank" class="card-ext-link">Live Site ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/AI-Employee" target="_blank" class="card-ext-link">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================================================
+             PROJECT 3 — AI Legal Agent
+             👉 src="images/project3.jpg"  →  apni image ka naam
+             👉 href="YOUR_LINK_HERE"      →  apna live link
+        ================================================ -->
+        <article class="project-card reveal delay-2" data-category="ai fullstack">
+          <div class="card-image">
+            <img
+              src="images/project3.jpg"
+              alt="AI Legal Agent"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="card-image-placeholder legal" style="display:none;">
+              <span>LEX</span>
+            </div>
+            <div class="card-overlay">
+              <a href="https://law-agent-2.vercel.app/" target="_blank" class="card-link">View Live ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/law-agent-2" target="_blank" class="card-link card-link-gh">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag">AI Agent</span>
+              <span class="tag">LegalTech</span>
+              <span class="card-year">2024</span>
+            </div>
+            <h2 class="card-title">AI Legal Agent</h2>
+            <p class="card-desc">
+              An intelligent legal assistant powered by LLMs. Automates document review, generates legal drafts, and handles client query resolution with high accuracy.
+            </p>
+            <div class="card-stack">
+              <span>Python</span>
+              <span>Dialogflow</span>
+              <span>Next.js</span>
+              <span>Node.js</span>
+              <span>React</span>
+            </div>
+            <div class="card-links">
+              <a href="https://law-agent-2.vercel.app/" target="_blank" class="card-ext-link">Live Site ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/law-agent-2" target="_blank" class="card-ext-link">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================================================
+             PROJECT 4 — Design Genie
+             👉 src="images/project4.jpg"  →  apni image ka naam
+             👉 href="YOUR_LINK_HERE"      →  apna live link
+        ================================================ -->
+        <article class="project-card reveal" data-category="ai">
+          <div class="card-image">
+            <img
+              src="images/project4.jpg"
+              alt="Design Genie"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="card-image-placeholder Design Genie" style="display:none;">
+              <span>IB</span>
+            </div>
+            <div class="card-overlay">
+              <a href="https://design-genie-mu.vercel.app/" target="_blank" class="card-link">View Live ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/design-genie" target="_blank" class="card-link card-link-gh">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag">AI E-Commerce</span>
+              <span class="tag">Automation</span>
+              <span class="card-year">2024</span>
+            </div>
+            <h2 class="card-title">Design Genie</h2>
+            <p class="card-desc">
+              Design Genie revolutionizes custom design with AI-powered technology. Based in the USA, we serve customers worldwide with two powerful options: instant digital downloads for designers, content creators, and businesses, or premium printed products for those who want physical apparel.
+            </p>
+            <div class="card-stack">
+              <span>Next.js</span>
+              <span>ChatGPT API</span>
+              <span>Dialogflow</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="card-links">
+              <a href="https://Design Genie.vercel.app/" target="_blank" class="card-ext-link">Live Site ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/design-genie" target="_blank" class="card-ext-link">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================================================
+             PROJECT 5 — TODO APP
+             👉 src="images/project5.jpg"  →  apni image ka naam
+             👉 href="YOUR_LINK_HERE"      →  apna live link
+        ================================================ -->
+        <article class="project-card reveal delay-1" data-category="fullstack">
+          <div class="card-image">
+            <img
+              src="images/project5.png"
+              alt="Full-Stack Todo App"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="card-image-placeholder" style="display:none;">
+              <span>TODO</span>
+            </div>
+            <div class="card-overlay">
+              <a href="https://hackathon-todo-coral.vercel.app/" target="_blank" class="card-link">View Live ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/hackathon-todo" target="_blank" class="card-link card-link-gh">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag">Full-Stack</span>
+              <span class="tag">EdTech</span>
+              <span class="card-year">2024</span>
+            </div>
+            <h2 class="card-title">Full-Stack Todo App</h2>
+            <p class="card-desc">
+              A modern todo application with full-stack functionality, including user authentication, task management, AI-Chatbots and real-time updates. Built with a focus on user experience and performance.
+            </p>
+            <div class="card-stack">
+              <span>React</span>
+              <span>Next.js</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+              <span>Stripe</span>
+            </div>
+            <div class="card-links">
+              <a href="https://hackathon-todo-coral.vercel.app/" target="_blank" class="card-ext-link">Live Site ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/hackathon-todo" target="_blank" class="card-ext-link">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================================================
+             PROJECT 6 —  Genie Sentiment Predictor
+             👉 src="images/project6.jpg"  →  apni image ka naam
+             👉 href="YOUR_LINK_HERE"      →  apna live link
+        ================================================ -->
+        <article class="project-card reveal delay-2" data-category="fullstack">
+          <div class="card-image">
+            <img
+              src="images/project6.jpg"
+              alt="Genie Sentiment Predictor"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="card-image-placeholder" style="display:none;">
+              <span>Sentiment</span>
+            </div>
+            <div class="card-overlay">
+              <a href="https://genie-sentiment.vercel.app/" target="_blank" class="card-link">View Live ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/Genie-Sentiment" target="_blank" class="card-link card-link-gh">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag">Full-Stack</span>
+              <span class="tag">Real-Time</span>
+              <span class="card-year">2024</span>
+            </div>
+            <h2 class="card-title">Genie Sentiment Predictor</h2>
+            <p class="card-desc">
+              An AI-powered sentiment analysis tool that predicts user emotions from text input. Features include real-time processing, customizable sentiment categories, and integration with various social media platforms.
+            </p>
+            <div class="card-stack">
+              <span>Python</span>
+              <span>TensorFlow</span>
+              <span>Flask</span>
+              <span>React</span>
+              <span>Next.js</span>
+              <span>Socket.io</span>
+              <span>Node.js</span>
+              <span>Supabase</span>
+            </div>
+            <div class="card-links">
+              <a href="https://genie-sentiment.vercel.app/" target="_blank" class="card-ext-link">Live Site ↗</a>
+              <a href="https://github.com/MUHAMMADSHAHRUKH459/Genie-Sentiment" target="_blank" class="card-ext-link">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA STRIP ===================== -->
+  <section class="works-cta reveal">
+    <div class="container">
+      <div class="cta-inner">
+        <h2>Have a project in mind?</h2>
+        <a href="contact.html" class="btn" data-transition><span>Let's Build It ↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Sitemap</h4>
+        <ul>
+          <li><a href="index.html"   data-transition>Home</a></li>
+          <li><a href="works.html"   data-transition>Works</a></li>
+          <li><a href="about.html"   data-transition>About</a></li>
+          <li><a href="contact.html" data-transition>Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Social</h4>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/shahrukh-javed459/" target="_blank">LinkedIn</a></li>
+          <li><a href="https://github.com/MUHAMMADSHAHRUKH459?"   target="_blank">GitHub</a></li>
+          <li><a href="https://www.instagram.com/shahruk_javed_/"  target="_blank">Instagram</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:shahrukhjaved459@gmail.com">shahrukhjaved459@gmail.com</a></li>
+          <li><a href="tel:+923205421692">+92 320 542 1692</a></li>
+          <li><a>Karachi, Pakistan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Shahrukh Javed — Crafted in Karachi with ♥</p>
+      <a href="#" class="back-top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/works.js"></script>
+</body>
+</html>
